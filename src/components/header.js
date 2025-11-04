@@ -2,7 +2,7 @@ export default function Header() {
   return `
     <header class="site-header">
       <div class="header-container">
-        <img src="../public/images/GITVS LOGO.png" alt="Galaxy Institute Logo" class="logo" />
+        <img src="./public/images/GITVS LOGO.png" alt="Galaxy Institute Logo" class="logo" />
         <h1 class="school-name">GALAXY INSTITUTE OF TECHNOLOGY AND VOCATIONAL STUDIES</h1>
         <button class="menu-toggle" onclick="toggleMenu()">☰</button>
         <nav class="nav-area" id="mobileMenu">
